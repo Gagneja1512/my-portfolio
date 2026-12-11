@@ -1,0 +1,26 @@
+build/asset-manifest.json
+  h_d33d91b83ae0d1 4,7,11
+build/index.html
+  h_d33d91b83ae0d1 1
+build/static/js/main.520274e8.js
+  h_d33d91b83ae0d1 1-3
+build/static/js/main.520274e8.js.map
+  h_d33d91b83ae0d1 1
+src/App.js
+  h_d33d91b83ae0d1 225,270,579,711
+src/components/Terminal.js
+  h_d33d91b83ae0d1 6,8,26-29,32-33
+src/data/portfolio.js
+  h_d33d91b83ae0d1 94-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5efc74d430461edc8465224f4d787c0633db96dc",
+  "prompts": {},
+  "humans": {
+    "h_d33d91b83ae0d1": {
+      "author": "Aaditya Gagneja <aadityaarora1215@gmail.com>"
+    }
+  }
+}
