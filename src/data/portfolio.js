@@ -93,6 +93,15 @@ export const projects = [
   },
   {
     icon: "⌘",
+    title: "Multi-LLM Daily Digest Engine",
+    details: [
+      "Built an automated nightly technical digest pipeline powered by GitHub Actions (10:00 PM IST cron) and Gmail SMTP with deterministic state tracking in progress.json.",
+      "Implemented multi-provider LLM failover across Gemini, OpenAI GPT, xAI Grok, and Groq APIs, HTML validation, and an adaptive mode with rotating deep-dive drills.",
+    ],
+    tags: ["PYTHON", "GEMINI", "OPENAI", "GITHUB ACTIONS", "SMTP"],
+  },
+  {
+    icon: "⌘",
     title: "ReelScore",
     details: [
       "Built a privacy-first Chrome and Firefox extension that captures Instagram Reel activity through browser event listeners without private APIs or server-side tracking.",

@@ -222,7 +222,7 @@ function App() {
           <div className="nav-actions">
             <a
               className="resume-small"
-              href="https://drive.google.com/file/d/18NH18EiXKWzL5FZ1wgabLACe7kG6Uv1G/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1uLiITZOFwOwAIgv2IDSOS1KSNkRd7Ue_/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
             >
@@ -267,7 +267,7 @@ function App() {
               </a>
               <a
                 className="hero-secondary"
-                href="https://drive.google.com/file/d/18NH18EiXKWzL5FZ1wgabLACe7kG6Uv1G/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1uLiITZOFwOwAIgv2IDSOS1KSNkRd7Ue_/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -576,7 +576,7 @@ function App() {
             </p>
             <a
               className="resume-large"
-              href="https://drive.google.com/file/d/18NH18EiXKWzL5FZ1wgabLACe7kG6Uv1G/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1uLiITZOFwOwAIgv2IDSOS1KSNkRd7Ue_/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
             >
@@ -708,7 +708,7 @@ function App() {
                 {light ? "Switch to dark mode" : "Switch to light mode"}
               </button>
               <a
-                href="https://drive.google.com/file/d/18NH18EiXKWzL5FZ1wgabLACe7kG6Uv1G/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1uLiITZOFwOwAIgv2IDSOS1KSNkRd7Ue_/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
               >

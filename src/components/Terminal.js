@@ -3,8 +3,9 @@ import { useEffect, useRef, useState } from "react";
 const files = {
   "~": ["README.md", "contact.txt", "metrics", "projects", "skills.txt"],
   "~/metrics": ["latency.txt", "requests.txt", "reliability.txt"],
-  "~/projects": ["cron-os", "reelscore"],
+  "~/projects": ["cron-os", "multi-llm-digest", "reelscore"],
   "~/projects/cron-os": ["README.md", "stack.txt"],
+  "~/projects/multi-llm-digest": ["README.md", "stack.txt"],
   "~/projects/reelscore": ["README.md", "stack.txt"],
 };
 
@@ -22,9 +23,14 @@ const fileContents = {
   "~/projects/cron-os/README.md":
     "Distributed Event Scheduler (CRON-OS)\n\n- FastAPI control plane with PostgreSQL task claiming and transactional outbox.\n- Kafka dispatch to concurrent Go workers with idempotency, retries, rate limiting, and DLQ isolation.",
   "~/projects/cron-os/stack.txt": "FastAPI, Go, Kafka, PostgreSQL, Redis, React",
+  "~/projects/multi-llm-digest/README.md":
+    "Multi-LLM Daily Digest Engine\n\n- Automated nightly technical digest pipeline via GitHub Actions and Gmail SMTP.\n- Features multi-provider LLM failover (Gemini, OpenAI, Grok, Groq) and deterministic state tracking.",
+  "~/projects/multi-llm-digest/stack.txt":
+    "Python, Gemini, OpenAI, xAI Grok, Groq, GitHub Actions, Gmail SMTP",
   "~/projects/reelscore/README.md":
     "ReelScore\n\n- Privacy-first Chrome and Firefox extension for local Instagram Reel analytics.\n- Persists observed activity across 8 IndexedDB tables without private APIs or server-side tracking.",
-  "~/projects/reelscore/stack.txt": "TypeScript, React, IndexedDB, Dexie, Manifest V3",
+  "~/projects/reelscore/stack.txt":
+    "TypeScript, React, IndexedDB, Dexie, Manifest V3",
 };
 
 const shortcuts = [
